@@ -2,88 +2,59 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="design/Home.css">
     <title>Welcome to Connectra</title>
-    <link rel="stylesheet" href="Landing.css">
 </head>
 <body>
-    <header class="header">
-        <div class="Company-logo">
-            <img src="./images/logo-hamnida.png" alt="Connectra Logo" class="logo2">
-            <h2 class="Company-name">Connectra</h2>
-        </div>
-        <nav>
-            <ul class="list">
-                <li><a href="#Company-Overview">Overview</a></li>
-                <li><a href="#Services-Offered">Services</a></li>
-                <li><a href="#Vission-Mission">Vision & Mission</a></li>
-                <li><a href="#Contact-Information">Contact</a></li>
+    <header class="header d-flex justify-content-between align-items-center px-3 px-md-4">
+        <a class="Company-logo d-flex align-items-center text-decoration-none" href="index.html" aria-label="Connectra home">
+            <img src="images/logo-hamnida.png" alt="Connectra Logo" class="logo2 me-2">
+            <h2 class="Company-name mb-0">Connectra</h2>
+        </a>
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <nav class="collapse d-lg-block" id="navbarNav">
+            <ul class="list d-flex gap-3 gap-md-4 mb-0">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pages/Services.html">Services</a></li>
+                <li><a href="pages/About.html">About</a></li>
+                <li><a href="pages/Contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
-    <main>
-        <div class="Company-slogan">
-            <img src="./images/download-(5).jpg" alt="Creative Media" class="welcome-image">
-            <div class="slogan-content">
+    <main class="container-fluid px-3 px-md-4 px-lg-5">
+        <section class="Company-slogan d-flex flex-column flex-lg-row align-items-center justify-content-between mx-auto my-4 p-3 p-md-4">
+            <div class="col-12 col-lg-6 text-center text-lg-start mb-4 mb-lg-0">
+                <img src="images/download-(5).jpg" alt="Creative Media" class="welcome-image img-fluid">
+            </div>
+            <div class="col-12 col-lg-6 slogan-content text-center text-lg-start">
                 <h1>Creative Editing. Powerful Visual Stories.</h1>
                 <p>We turn your raw footage into professional, high-impact content.</p>
             </div>
-        </div>
-        <section id="Services-Offered">
-            <h2>Our Services</h2>
-            <ul class="Services-list">
-                <li class="Services-item">
-                    <img src="./images/download-(2).jpg" alt="Video-Editing" class="Services-image">
-                    <p><strong>Video Editing</strong> - Cinematic edits, YouTube videos, promotional content.</p>
-                </li>
-                <li class="Services-item">
-                    <p><strong>Photo Editing</strong>- color grading, enhancement or manipulating images to achieve a specific look.</p>
-                    <img src="./images/Photo-edit.jpg" alt="Photo-Editing" class="Services-image">
-                </li>
-                <li class="Services-item">
-                    <img src="./images/event.jpg" alt="Event-Coverage" class="Services-image">
-                    <p><strong>Event Coverage Editing</strong>- Weddings, birthdays</p>
-                </li>
-                <li class="Services-item">
-                    <p><strong>Graphic Design</strong>- thumbnails, banners, marketing materials.</p>
-                    <img src="./images/man.jpg" alt="Graphic Design" class="Services-image">
-                </li>
-            </ul>
         </section>
-        <section id="Company-Overview">
-            <h2>About Connectra</h2>
-            <p>At Connectra, we are passionate about storytelling through video. With years of experience in the industry, our team of skilled editors and creatives is dedicated to bringing your vision to life. Whether you're a business looking to create compelling marketing content or an individual wanting to preserve precious memories, we are here to help you tell your story in the most impactful way possible.</p>
-        </section>
-        <section id="Vission-Mission">
-            <h2>Vision and Mission</h2>
-            <div class="vm-row">
-                <div class="vm-box">
-                    <h3>Vision</h3>
-                    <p>To become a trusted creative partner delivering high-quality digital media solutions.</p>
-                     </div>
-                    <div class="vm-box">
-                    <h3>Mission</h3>
-                    <p>To provide innovative, professional, and affordable editing services that bring stories to life.</p>
-                </div>
+        <section class="logo-software d-flex flex-column align-items-center mx-auto my-4 p-3 p-md-4">
+            <h2 class="text-center">Our Expertise</h2>
+            <div class="software-row d-flex flex-column flex-md-row gap-3 gap-md-4 justify-content-center w-100">
+                <div class="software-box text-center p-3 p-md-4"><img src="images/CapCut_Logo.png" alt="CapCut" class="software-logo img-fluid mb-2"><p class="mb-0">Video Editing</p></div>
+                <div class="software-box text-center p-3 p-md-4"><img src="images/Adobe_Photoshop.png" alt="Adobe Photoshop" class="software-logo img-fluid mb-2"><p class="mb-0">Photo Editing</p></div>
             </div>
         </section>
-        <section id="Contact-Information">
-            <h2>Contact Us</h2>
-            <p>Ready to bring your project to life? Get in touch with us today.</p>
-            <ul>
-                <li>Email: support@connectra.com</li>
-                <li>Phone: +63 09484982617</li>
-            </ul>
-                <div class="message-box">
-                    <label for="message">Message:</label>
-                    <textarea id="message" rows="5"  placeholder="Write your message here."></textarea>
-                </div>
-                <button class="Submit-Button" onclick="document.write('Message submitted successfully!')">Submit</button>
+        <section class="intro mx-auto my-4 p-3 p-md-4">
+            <h2 class="text-center">Sample Videos</h2>
+            <div class="video-row d-flex flex-column flex-md-row gap-3 gap-md-4 mt-4">
+                <div class="video-box text-center p-3 p-md-4"><video src="video/sample.mp4" controls preload="metadata" class="intro-video img-fluid mb-3">Your browser does not support video playback.</video><p class="mb-0">Experience our editing style with this sample video.</p></div>
+                <div class="video-box text-center p-3 p-md-4"><video src="video/ps.mp4" controls preload="metadata" class="intro-video img-fluid mb-3">Your browser does not support video playback.</video><p class="mb-0">See our photo editing skills in action.</p></div>
+                <div class="video-box text-center p-3 p-md-4"><video src="video/Beduya,Samuel Dennis &amp; Bangcale, Ariel Angel.mp4" controls preload="metadata" class="intro-video img-fluid mb-3">Your browser does not support video playback.</video><p class="mb-0">Beduya, Samuel Dennis &amp; Bangcale, Ariel Angel</p></div>
+            </div>
         </section>
+        <div class="modal fade" id="welcomeModal" tabindex="-1" aria-labelledby="welcomeModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered mx-3 mx-md-auto"><div class="modal-content custom-modal"><div class="modal-header custom-modal-header"><h2 class="modal-title fs-5" id="welcomeModalLabel">Welcome to Connectra!</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><p>Explore our creative editing services and sample videos.</p></div><div class="modal-footer custom-modal-footer"><button type="button" class="btn modal-btn" data-bs-dismiss="modal">Get Started</button></div></div></div></div>
+        <div class="toast-container position-fixed bottom-0 end-0 p-2 p-md-3"><div id="welcomeToast" class="toast custom-toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-header custom-toast-header"><strong class="me-auto">Connectra</strong><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button></div><div class="toast-body">Welcome to our creative studio!</div></div></div>
     </main>
-    <footer>    
-        <p>&copy; 2026 Connectra. All rights reserved.</p>          
-    </footer>
+    <footer class="text-center py-3"><p class="mb-0">&copy; 2026 Connectra. All rights reserved.</p></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/Home.js"></script>
 </body>
 </html>
-

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../design/Contact.css">
+    <title>Contact Us - Connectra</title>
+</head>
+<body>
+    <header class="header d-flex justify-content-between align-items-center px-3 px-md-4">
+        <a class="Company-logo d-flex align-items-center text-decoration-none" href="../index.html" aria-label="Connectra home"><img src="../images/logo-hamnida.png" alt="Connectra Logo" class="logo2 me-2"><h2 class="Company-name mb-0">Connectra</h2></a>
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <nav class="collapse d-lg-block" id="navbarNav"><ul class="list d-flex gap-3 gap-md-4 mb-0"><li><a href="../index.html">Home</a></li><li><a href="Services.html">Services</a></li><li><a href="About.html">About</a></li><li><a href="Contact.html">Contact</a></li></ul></nav>
+    </header>
+    <main class="container-fluid px-3 px-md-4 px-lg-5">
+        <div class="row justify-content-center"><div class="col-lg-8 col-md-10 col-sm-12">
+            <section id="reservation" class="my-4 my-md-5 p-3 p-md-4">
+                <h1 class="text-center mb-4">Reserve a Service</h1>
+                <form data-success-message="Your reservation has been received. We will contact you soon.">
+                    <div class="mb-3"><label for="reservation-name" class="form-label">Full Name</label><input id="reservation-name" type="text" name="name" class="form-control custom-input" required></div>
+                    <div class="mb-3"><label for="reservation-email" class="form-label">Email</label><input id="reservation-email" type="email" name="email" class="form-control custom-input" required></div>
+                    <div class="mb-3"><label for="service" class="form-label">Select Service</label><select id="service" name="service" class="form-select custom-select" required><option value="" selected disabled>Select a service</option><option>Video Editing</option><option>Photo Editing</option><option>Event Coverage Editing</option><option>Graphic Design</option></select></div>
+                    <div class="mb-3"><label for="reservation-date" class="form-label">Reservation Date</label><input id="reservation-date" type="date" name="date" class="form-control custom-input" required></div>
+                    <div class="mb-3"><label for="details" class="form-label">Additional Details</label><textarea id="details" name="details" rows="4" class="form-control custom-input" placeholder="Write details about your project..."></textarea></div>
+                    <button type="submit" class="btn custom-btn w-100">Reserve Now</button>
+                </form>
+            </section>
+            <section id="Contact-Information" class="my-4 my-md-5 p-3 p-md-4">
+                <h2 class="text-center">Send Us Feedback</h2><p class="text-center">We'd love to hear your thoughts! Share your feedback with us.</p>
+                <ul class="list-group list-group-flush bg-transparent mb-4"><li class="list-group-item bg-transparent text-white border-secondary"><strong>Email:</strong> <a class="text-white" href="mailto:Connectra@gmail.com">ectraconn99@gmail.com</a></li><li class="list-group-item bg-transparent text-white border-secondary"><strong>Phone:</strong> <a class="text-white" href="tel:+6309484982617">+63 09484982617</a></li></ul>
+                <form data-success-message="Thank you for your feedback!"><div class="mb-3"><label for="feedback-name" class="form-label">Your Name</label><input type="text" id="feedback-name" name="feedback_name" class="form-control custom-input" placeholder="Enter your name" required></div><div class="mb-3"><label for="feedback-email" class="form-label">Your Email</label><input type="email" id="feedback-email" name="feedback_email" class="form-control custom-input" placeholder="Enter your email" required></div><div class="mb-3"><label for="feedback-message" class="form-label">Your Feedback</label><textarea id="feedback-message" name="feedback_message" class="form-control custom-textarea" rows="5" placeholder="Write your feedback here..." required></textarea></div><button type="submit" class="btn Submit-Button mt-3 w-100">Send Feedback</button></form>
+            </section>
+        </div></div>
+    </main>
+    <footer class="text-center py-3"><p class="mb-0">&copy; 2026 Connectra. All rights reserved.</p></footer>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="formToast" class="toast custom-toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-header custom-toast-header"><strong class="me-auto">Connectra</strong><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button></div><div id="formToastMessage" class="toast-body"></div></div></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script><script src="../js/Contact.js"></script>
+</body>
+</html>

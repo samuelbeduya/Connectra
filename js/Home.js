@@ -1,9 +1,9 @@
-  document.addEventListener('DOMContentLoaded', function() {
-            var myModal = new bootstrap.Modal(document.getElementById('welcomeModal'));
-            myModal.show();
-            
-            setTimeout(function() {
-                var toast = new bootstrap.Toast(document.getElementById('welcomeToast'));
-                toast.show();
-            }, 2000);
-        });
+document.addEventListener('DOMContentLoaded', () => {
+    if (typeof bootstrap === 'undefined') return;
+
+    const modalElement = document.getElementById('welcomeModal');
+    const toastElement = document.getElementById('welcomeToast');
+
+    if (modalElement) new bootstrap.Modal(modalElement).show();
+    if (toastElement) setTimeout(() => new bootstrap.Toast(toastElement).show(), 2000);
+});
