@@ -1,0 +1,402 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(../images/black\ background\ for\ pageant.jpg);
+    background-size: cover;
+    background-blend-mode: darken;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 30px;
+    align-items: center;
+    background: transparent;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    position: relative;
+    z-index: 1000;
+}
+
+.Company-logo{
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+
+.logo2{
+    width: 100px;
+    height: auto;
+}
+
+.Company-name{
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+}
+
+.list{
+    list-style-type: none;
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+.list li a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.list li a:hover{
+    color: #ff6347;
+}
+
+main {
+    flex: 1;
+}
+
+#reservation{
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    color: white;
+}
+
+#reservation h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#Contact-Information{
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: left;
+    color: white;
+    padding: 40px 30px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+#Contact-Information h2{
+    font-size: 50px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#Contact-Information p{
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.custom-input, 
+.custom-select {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    padding: 12px !important;
+    border-radius: 5px !important;
+    width: 100% !important;
+}
+
+.custom-input:focus, 
+.custom-select:focus {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    border-color: #ff6347 !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 99, 71, 0.25) !important;
+    color: white !important;
+    outline: none !important;
+}
+
+.custom-input::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.custom-select option {
+    background-color: #333 !important;
+    color: white !important;
+}
+
+.form-label {
+    color: white !important;
+    font-weight: 500 !important;
+    margin-bottom: 5px !important;
+}
+
+.form-control.custom-textarea {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 10px !important;
+    padding: 12px 14px !important;
+}
+
+.form-control.custom-textarea:focus {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    border-color: #ff6347 !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 99, 71, 0.25) !important;
+    color: white !important;
+    outline: none !important;
+}
+
+.form-control.custom-textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.custom-btn {
+    background-color: #ff6347 !important;
+    color: white !important;
+    border: none !important;
+    padding: 12px !important;
+    border-radius: 5px !important;
+    font-weight: 600 !important;
+    transition: 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.custom-btn:hover {
+    background-color: #ff3c1f !important;
+    transform: translateY(-2px) !important;
+}
+
+.Submit-Button {
+    background-color: #ff6347 !important;
+    color: white !important;
+    border: none !important;
+    padding: 12px 30px !important;
+    font-size: 16px !important;
+    border-radius: 5px !important;
+    transition: all 0.3s ease !important;
+    font-weight: 600 !important;
+}
+
+.Submit-Button:hover {
+    background-color: #e55339 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 5px 15px rgba(255, 99, 71, 0.3) !important;
+}
+
+.list-group-item {
+    background-color: transparent !important;
+    color: white !important;
+    border-color: #ff6347 !important;
+    font-size: 16px;
+    padding: 12px 15px !important;
+}
+
+.list-group-item strong {
+    color: #ff6347 !important;
+}
+
+.custom-toast {
+    background-color: rgba(10, 10, 10, 0.95) !important;
+    color: white !important;
+    backdrop-filter: blur(10px) !important;
+    border: 1px solid #ff6347 !important;
+    min-width: 250px !important;
+    border-radius: 8px !important;
+}
+
+.custom-toast-header {
+    background-color: #ff6347 !important;
+    color: white !important;
+    border-top-left-radius: 8px !important;
+    border-top-right-radius: 8px !important;
+}
+
+.custom-toast-header .btn-close {
+    filter: invert(1) !important;
+}
+
+.toast-container {
+    z-index: 1050 !important;
+}
+
+footer{
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    background: transparent;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    margin-top: auto;
+}
+
+.navbar-toggler {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    border: 1px solid #ff6347 !important;
+    padding: 8px 12px !important;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1) !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none !important;
+    outline: 2px solid #ff6347 !important;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 600;
+    transition: 0.3s ease;
+    padding: 0.5rem 1rem !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ff6347 !important;
+}
+
+@media (max-width: 991px) {
+    .collapse:not(.show) {
+        display: none;
+    }
+    
+    .collapse.show {
+        display: block;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: rgba(10, 10, 10, 0.95);
+        backdrop-filter: blur(20px);
+        padding: 20px;
+        z-index: 999;
+        border-top: 1px solid #ff6347;
+    }
+    
+    .collapse.show .list {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+}
+
+.custom-modal {
+    background-color: rgba(10, 10, 10, 0.95) !important;
+    color: white !important;
+    backdrop-filter: blur(20px) !important;
+    border: 1px solid rgba(255, 99, 71, 0.3) !important;
+    border-radius: 10px !important;
+}
+
+.custom-modal-header {
+    border-bottom: 1px solid #ff6347 !important;
+    padding: 1rem !important;
+}
+
+.custom-modal-header .modal-title {
+    color: #ff6347 !important;
+}
+
+.custom-modal-header .btn-close {
+    filter: invert(1) !important;
+}
+
+.custom-modal-footer {
+    border-top: 1px solid #ff6347 !important;
+    padding: 1rem !important;
+}
+
+.modal-btn {
+    background-color: #ff6347 !important;
+    color: white !important;
+    padding: 8px 25px !important;
+    border-radius: 5px !important;
+    border: none !important;
+    transition: 0.3s ease !important;
+}
+
+.modal-btn:hover {
+    background-color: #e55339 !important;
+}
+
+@media (max-width: 900px) {
+    #Contact-Information h2{
+        font-size: 36px;
+    }
+
+    #Contact-Information p{
+        font-size: 16px;
+    }
+    
+    #Contact-Information {
+        padding: 30px 20px;
+    }
+
+    #reservation h2 {
+        font-size: 28px;
+    }
+    
+    #reservation {
+        margin: 30px 15px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 10px 15px;
+    }
+    
+    .logo2 {
+        width: 70px;
+    }
+    
+    .Company-name {
+        font-size: 20px;
+    }
+    
+    #Contact-Information h2 {
+        font-size: 30px;
+    }
+    
+    .Submit-Button {
+        width: 100%;
+    }
+    
+    .custom-btn {
+        width: 100%;
+    }
+    
+    .list-group-item {
+        font-size: 14px;
+        padding: 10px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    #Contact-Information {
+        padding: 20px 15px;
+        margin: 20px 10px;
+    }
+    
+    #reservation {
+        margin: 20px 10px;
+        padding: 20px 15px;
+    }
+    
+    .form-control.custom-textarea {
+        min-height: 120px;
+    }
+}

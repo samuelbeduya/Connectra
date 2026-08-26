@@ -1,0 +1,392 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(../images/black\ background\ for\ pageant.jpg);
+    background-size: cover;
+    background-blend-mode: darken;
+    font-family: 'Poppins', sans-serif;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 30px;
+    align-items: center;
+    background: transparent;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    position: relative;
+    z-index: 1000;
+}
+
+.Company-logo{
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+
+.logo2{
+    width: 100px;
+    height: auto;
+}
+
+.Company-name{
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+}
+
+.list{
+    list-style-type: none;
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+.list li a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.list li a:hover{
+    color: #ff6347;
+}
+
+main{
+    padding: 40px 20px;
+    text-align: center;
+}
+
+main ul{
+    list-style-type: none;
+}
+
+main section{
+    margin-bottom: 30px;
+}
+
+.Company-slogan{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    font-size: 22px;
+    color: white;
+    margin-bottom: 40px;
+    max-width: 1250px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    border-radius: 10px;
+}
+
+.slogan-content{
+    flex: 1;
+    max-width: 650px;
+    text-align: left;
+}
+
+.welcome-image{
+    width: min(100%, 500px);
+    max-width: 500px;
+    flex-shrink: 0;
+    height: auto;
+    margin-top: 0px;
+    display: block;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    border-radius: 10px;
+}
+
+.logo-software{
+    width: min(100%, 1250px);
+    max-width: 1250px;
+    height: auto;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    border-radius: 10px;
+    padding: 20px 30px; 
+}
+
+.logo-software img {
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.software-row{
+    width: min(100%, 400px);
+    display: flex;
+    gap: 20px;
+    justify-content: center; 
+    align-items: center;
+}
+
+.software-box{
+    flex: 1;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.software-box:hover{
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+.video-box:hover{
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+.intro{
+    max-width: 1250px;
+    width: min(100%, 1250px);
+    margin: 0 auto;
+    text-align: center;
+    color: white;
+    padding: 40px 30px;
+    height: auto;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    border-radius: 10px;
+}
+
+.video-row{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.video-box{
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    border-radius: 10px;
+}
+
+.intro-video{
+    width: min(100%, 800px);
+    max-width: 800px;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    border-radius: 10px;
+}
+
+.intro-video:hover{
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+.slogan-content:hover{
+    color: #ff6347;
+}
+
+.welcome-image:hover{
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+footer{
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    background: transparent;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    margin-top: 40px;
+}
+
+.navbar-toggler {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    border: 1px solid #ff6347 !important;
+    padding: 8px 12px !important;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1) !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none !important;
+    outline: 2px solid #ff6347 !important;
+}
+
+@media (max-width: 991px) {
+    .collapse:not(.show) {
+        display: none;
+    }
+    
+    .collapse.show {
+        display: block;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: rgba(10, 10, 10, 0.95);
+        backdrop-filter: blur(20px);
+        padding: 20px;
+        z-index: 999;
+        border-top: 1px solid #ff6347;
+    }
+    
+    .collapse.show .list {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+}
+
+.custom-modal {
+    background-color: rgba(10, 10, 10, 0.95) !important;
+    color: white !important;
+    backdrop-filter: blur(20px) !important;
+    border: 1px solid rgba(255, 99, 71, 0.3) !important;
+    border-radius: 10px !important;
+}
+
+.custom-modal-header {
+    border-bottom: 1px solid #ff6347 !important;
+    padding: 1rem !important;
+}
+
+.custom-modal-header .modal-title {
+    color: #ff6347 !important;
+}
+
+.custom-modal-header .btn-close {
+    filter: invert(1) !important;
+}
+
+.custom-modal-footer {
+    border-top: 1px solid #ff6347 !important;
+    padding: 1rem !important;
+}
+
+.modal-btn {
+    background-color: #ff6347 !important;
+    color: white !important;
+    padding: 8px 25px !important;
+    border-radius: 5px !important;
+    border: none !important;
+    transition: 0.3s ease !important;
+}
+
+.modal-btn:hover {
+    background-color: #ff3c1f !important;
+}
+
+.custom-toast {
+    background-color: rgba(10, 10, 10, 0.95) !important;
+    color: white !important;
+    backdrop-filter: blur(10px) !important;
+    border: 1px solid #ff6347 !important;
+    min-width: 250px !important;
+    border-radius: 8px !important;
+}
+
+.custom-toast-header {
+    background-color: #ff6347 !important;
+    color: white !important;
+    border-top-left-radius: 8px !important;
+    border-top-right-radius: 8px !important;
+}
+
+.custom-toast-header .btn-close {
+    filter: invert(1) !important;
+}
+
+.toast-container {
+    z-index: 1050 !important;
+}
+
+@media (max-width: 900px) {
+    .Company-slogan{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .slogan-content{
+        text-align: center;
+        max-width: 100%;
+    }
+    .welcome-image{
+        width: min(100%, 400px);
+    }
+
+    .list{
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    main{
+        padding: 20px 10px;
+    }
+    
+    .software-row {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .software-box {
+        width: 100%;
+    }
+    
+    .video-row {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 10px 15px;
+    }
+    
+    .logo2 {
+        width: 70px;
+    }
+    
+    .Company-name {
+        font-size: 20px;
+    }
+}
